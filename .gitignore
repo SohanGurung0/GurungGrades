@@ -1,17 +1,5 @@
-# Build outputs
-bin/
-obj/
-
-# User-specific files
-.vs/
-*.user
-*.suo
-
-# OS-generated files
-.DS_Store
-
 # ==========================================
-# .NET Build Output
+# .NET / MAUI build output
 # ==========================================
 bin/
 obj/
@@ -21,7 +9,23 @@ obj/
 x64/
 x86/
 [Aa]rtifacts/
+AppPackages/
+BundleArtifacts/
+publish/
+*.binlog
 
+# Published app packages
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+*.apk
+*.aab
+*.ipa
+
+# ==========================================
+# Visual Studio / IDE user files
+# ==========================================
 .vs/
 *.user
 *.suo
@@ -36,34 +40,64 @@ x86/
 .idea/
 *.sln.iml
 
+# ==========================================
+# NuGet
+# ==========================================
 *.nupkg
 *.snupkg
 .nuget/
 
+# ==========================================
+# Signing keys and secrets - never commit
+# ==========================================
 *.keystore
 *.jks
 *.p12
+*.pfx
+*.snk
 *.mobileprovision
-
-*.db
-*.sqlite
-*.sqlite3
+local.properties
 
 .env
 .env.*
 !.env.example
 secrets.json
+appsettings.Local.json
 
+# ==========================================
+# Local SQLite database (contains student data)
+# ==========================================
+*.db
+*.db3
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-shm
+*.db-wal
+*.db3-journal
+*.db3-shm
+*.db3-wal
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite3-journal
+*.sqlite3-shm
+*.sqlite3-wal
 
+# ==========================================
+# Logs, temp and test output
+# ==========================================
 *.log
 *.tmp
 *.temp
-
-.DS_Store
-Thumbs.db
-Desktop.ini
-
 TestResults/
 coverage/
 *.coverage
 *.coveragexml
+
+# ==========================================
+# OS files
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
