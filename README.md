@@ -1,0 +1,1 @@
+This is my MAUI project 
